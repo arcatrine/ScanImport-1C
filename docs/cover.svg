@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 230" width="1100" height="230" role="img" aria-label="ScanImport 1С. Из фотографии в документ">
+<rect width="1100" height="230" rx="20" fill="#10263b"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+<text x="49" y="56" fill="#65e5c3" font-size="15" font-weight="bold" letter-spacing="3">ЛОКАЛЬНОЕ РАСПОЗНАВАНИЕ</text>
+<text x="45" y="133" fill="white" font-weight="bold" font-size="70">ScanImport <tspan fill="#ffc657">1С</tspan></text>
+<text x="49" y="180" font-size="23" fill="#c9d9e7">От фотографии до проверки документа</text>
+<g stroke="#65e5c3" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M642 83h-14V64h19m53 0h19v19m0 54v19h-19m-53 0h-19v-19"/>
+<rect x="647" y="77" width="53" height="66" rx="5" stroke="#fff"/><path d="M658 92h29m-29 34h20M638 109h72"/>
+<path d="M743 110h40m-10-10 10 10-10 10m129-10h40m-10-10 10 10-10 10" stroke="#6e8aa5"/>
+<rect x="806" y="70" width="72" height="80" rx="7" stroke="#fff"/><path d="M819 89h45m-45 20h45m-45 20h45m-23-40v40"/>
+<circle cx="1002" cy="110" r="43" fill="#ffc657" stroke="none"/><path d="m981 110 14 14 28-30" stroke="#10263b" stroke-width="7"/>
+</g></g></svg>
