@@ -1,0 +1,19 @@
+{
+  "kind": "materials_receipt",
+  "target_document": "ПоступлениеМЗ",
+  "number": "014",
+  "date": "2026-01-21",
+  "organization": "Учебная организация",
+  "items": [
+    {
+      "name": "Учебная позиция",
+      "inventory_number": "000000004",
+      "quantity": "1",
+      "price": "100",
+      "amount": "100"
+    }
+  ],
+  "total": "100",
+  "hash": "demo-4",
+  "review": []
+}

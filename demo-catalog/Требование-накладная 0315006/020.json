@@ -1,0 +1,19 @@
+{
+  "kind": "requisition_0315006",
+  "target_document": "ТребованиеНакладная0315006",
+  "number": "020",
+  "date": "2026-01-21",
+  "organization": "Учебная организация",
+  "items": [
+    {
+      "name": "Учебная позиция",
+      "inventory_number": "000000010",
+      "quantity": "1",
+      "price": "100",
+      "amount": "100"
+    }
+  ],
+  "total": "100",
+  "hash": "demo-10",
+  "review": []
+}

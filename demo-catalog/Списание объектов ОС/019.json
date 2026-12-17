@@ -1,0 +1,19 @@
+{
+  "kind": "asset_writeoff",
+  "target_document": "СписаниеОбъектовОС",
+  "number": "019",
+  "date": "2026-01-21",
+  "organization": "Учебная организация",
+  "items": [
+    {
+      "name": "Учебная позиция",
+      "inventory_number": "000000009",
+      "quantity": "1",
+      "price": "100",
+      "amount": "100"
+    }
+  ],
+  "total": "100",
+  "hash": "demo-9",
+  "review": []
+}

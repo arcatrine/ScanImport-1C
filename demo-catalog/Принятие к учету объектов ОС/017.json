@@ -1,0 +1,19 @@
+{
+  "kind": "asset_acceptance",
+  "target_document": "ПринятиеКУчетуОС",
+  "number": "017",
+  "date": "2026-01-21",
+  "organization": "Учебная организация",
+  "items": [
+    {
+      "name": "Учебная позиция",
+      "inventory_number": "000000007",
+      "quantity": "1",
+      "price": "100",
+      "amount": "100"
+    }
+  ],
+  "total": "100",
+  "hash": "demo-7",
+  "review": []
+}

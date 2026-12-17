@@ -1,0 +1,15 @@
+*.exe
+*.zip
+*.gguf
+*.png
+*.jpg
+*.jpeg
+*.pdf
+*.log
+*.dt
+*.1CD
+.env*
+runtime/llama/
+*.json
+!demo-catalog/**/*.json
+!epf-src/**/*.json
